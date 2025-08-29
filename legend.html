@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Document</title>
-  <style>
+<style>
     fieldset {
       padding: 10px;
       max-width: 500px;
@@ -20,6 +20,7 @@
 
     input[type="text"],
     input[type="date"],
+    input[type="email"],
     select {
       width: 100%;
       padding: 5px;
@@ -42,6 +43,15 @@
     button {
       margin-right: 10px;
     }
+    
+
+    input:invalid {
+      border-color: black;
+    }
+    
+    input:valid {
+      border-color: green;
+    }
 
   </style>
 </head>
@@ -54,9 +64,9 @@
       <input type="text" placeholder="Your Name" id="Name"required>
       <label for="Contact">Contact</label>
       <input type="text" placeholder="Your Cel" id="Contact"required>
-      <label for="Email">Email</label>
-      <input type="text" placeholder="Your Email" id="Email" required>
-      <label for="Address">Address</label>
+      <label for="Email">Email</label><br><br>
+      <input type="email" placeholder="Your Email" id="Email" required><br><br>
+      <label for="Address">Address</label><br><br>
       <input type="text" placeholder="Your Address" id="Address"required>
       <label for="Service">Service</label>
       <select id="Service"required>
@@ -67,7 +77,7 @@
         <option value="Research">Research</option>
       </select><br><br>
       <label for="date">Date</label>
-      <input type="date" name="Date" id="date"><br><br>  
+      <input type="date" name="Date" id="date"required><br><br>  
       <label for="Reviews">Reviews</label><br><br>         
         <label for="Excellent">Excellent</label>
         <input type="checkbox" name="rating" id="Excellent"><br><br>      
